@@ -1,17 +1,293 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Supercars — a React gallery of the fastest road cars</title>
-    <meta name="description" content="An editorial gallery of ten supercars: filter by country, sort by power, and open any car for its full spec sheet." />
-    <meta name="theme-color" content="#0b0d10" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUXURY CAR GALLERY | Premium Supercars</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header class="header" id="header">
+    <div class="container">
+      <div class="logo">
+        <h1><span class="luxury">SUPERCARS</span> GALLERY</h1>
+      </div>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#gallery" class="nav-link" data-section="gallery">Gallery</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="menu-toggle" id="menuToggle">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1 class="hero-title">BEYOND<br>SPEED.<br>BEYOND<br>LUXURY.</h1>
+        <p class="hero-subtitle">Explore the world's most exclusive supercars</p>
+        <a href="#gallery" class="btn-primary">Discover</a>
+      </div>
+      <div class="floating-card" id="floatingCard">
+        <span class="card-label">GT3 RS</span>
+        <img src="images/gt3.jpg" alt="Porsche 911 GT3 RS">
+      </div>
+    </div>
+    <a href="#gallery" class="scroll-indicator" aria-label="Scroll down"><i class="fas fa-chevron-down"></i></a>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <h2 class="section-title reveal">Supercar Collection</h2>
+      <div class="filters reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ferrari">Ferrari</button>
+        <button class="filter-btn" data-filter="lamborghini">Lamborghini</button>
+        <button class="filter-btn" data-filter="porsche">Porsche</button>
+        <button class="filter-btn" data-filter="mclaren">McLaren</button>
+      </div>
+      <div class="cars-grid" id="carsGrid">
+
+        <article class="car-card" data-brand="ferrari">
+          <div class="car-image"><img src="images/ferrari-sf90.jpg" alt="Ferrari SF90 Stradale"></div>
+          <div class="car-info">
+            <h3>Ferrari SF90 Stradale</h3>
+            <p class="car-desc">The SF90 Stradale is Ferrari's first series production PHEV (Plug-in Hybrid Electric Vehicle).</p>
+            <div class="car-specs">
+              <span><i class="fas fa-bolt"></i>986 HP</span>
+              <span><i class="fas fa-stopwatch"></i>2.5s 0-60</span>
+              <span><i class="fas fa-road"></i>211 mph</span>
+            </div>
+            <div class="car-price">$625,000</div>
+          </div>
+        </article>
+
+        <article class="car-card" data-brand="lamborghini">
+          <div class="car-image"><img src="images/aventador-svj.jpg" alt="Lamborghini Aventador SVJ"></div>
+          <div class="car-info">
+            <h3>Lamborghini Aventador SVJ</h3>
+            <p class="car-desc">The Aventador SVJ represents the peak of Lamborghini's V12 production cars.</p>
+            <div class="car-specs">
+              <span><i class="fas fa-bolt"></i>759 HP</span>
+              <span><i class="fas fa-stopwatch"></i>2.8s 0-60</span>
+              <span><i class="fas fa-road"></i>217 mph</span>
+            </div>
+            <div class="car-price">$517,000</div>
+          </div>
+        </article>
+
+        <article class="car-card" data-brand="porsche">
+          <div class="car-image"><img src="images/porsche-911-turbo-s.jpg" alt="Porsche 911 Turbo S"></div>
+          <div class="car-info">
+            <h3>Porsche 911 Turbo S</h3>
+            <p class="car-desc">The 911 Turbo S combines everyday usability with extreme performance.</p>
+            <div class="car-specs">
+              <span><i class="fas fa-bolt"></i>640 HP</span>
+              <span><i class="fas fa-stopwatch"></i>2.6s 0-60</span>
+              <span><i class="fas fa-road"></i>205 mph</span>
+            </div>
+            <div class="car-price">$203,500</div>
+          </div>
+        </article>
+
+        <article class="car-card" data-brand="mclaren">
+          <div class="car-image"><img src="images/mclaren-720s.jpg" alt="McLaren 720S"></div>
+          <div class="car-info">
+            <h3>McLaren 720S</h3>
+            <p class="car-desc">The 720S represents a revolution in supercar design with its futuristic aesthetics.</p>
+            <div class="car-specs">
+              <span><i class="fas fa-bolt"></i>710 HP</span>
+              <span><i class="fas fa-stopwatch"></i>2.8s 0-60</span>
+              <span><i class="fas fa-road"></i>212 mph</span>
+            </div>
+            <div class="car-price">$299,000</div>
+          </div>
+        </article>
+
+        <article class="car-card" data-brand="ferrari">
+          <div class="car-image"><img src="images/ferrari-488.jpg" alt="Ferrari 488 Pista"></div>
+          <div class="car-info">
+            <h3>Ferrari 488 Pista</h3>
+            <p class="car-desc">The 488 Pista is a track-focused version of the 488 GTB with enhanced aerodynamics.</p>
+            <div class="car-specs">
+              <span><i class="fas fa-bolt"></i>711 HP</span>
+              <span><i class="fas fa-stopwatch"></i>2.85s 0-60</span>
+              <span><i class="fas fa-road"></i>211 mph</span>
+            </div>
+            <div class="car-price">$350,000</div>
+          </div>
+        </article>
+
+        <article class="car-card" data-brand="lamborghini">
+          <div class="car-image"><img src="images/huracan-evo.jpg" alt="Lamborghini Huracan EVO"></div>
+          <div class="car-info">
+            <h3>Lamborghini Huracan EVO</h3>
+            <p class="car-desc">The Huracan EVO represents the evolution of the most successful V10-powered Lamborghini.</p>
+            <div class="car-specs">
+              <span><i class="fas fa-bolt"></i>631 HP</span>
+              <span><i class="fas fa-stopwatch"></i>2.9s 0-60</span>
+              <span><i class="fas fa-road"></i>202 mph</span>
+            </div>
+            <div class="car-price">$261,274</div>
+          </div>
+        </article>
+
+        <article class="car-card" data-brand="porsche">
+          <div class="car-image"><img src="images/taycan.jpg" alt="Porsche Taycan Turbo S"></div>
+          <div class="car-info">
+            <h3>Porsche Taycan Turbo S</h3>
+            <p class="car-desc">Porsche's first all-electric car sets new standards for electric performance.</p>
+            <div class="car-specs">
+              <span><i class="fas fa-bolt"></i>750 HP</span>
+              <span><i class="fas fa-stopwatch"></i>2.6s 0-60</span>
+              <span><i class="fas fa-road"></i>161 mph</span>
+            </div>
+            <div class="car-price">$185,000</div>
+          </div>
+        </article>
+
+        <article class="car-card" data-brand="mclaren">
+          <div class="car-image"><img src="images/mcp1.jpg" alt="McLaren P1"></div>
+          <div class="car-info">
+            <h3>McLaren P1</h3>
+            <p class="car-desc">The P1 is McLaren's hypercar that combines a twin-turbo V8 with an electric motor.</p>
+            <div class="car-specs">
+              <span><i class="fas fa-bolt"></i>903 HP</span>
+              <span><i class="fas fa-stopwatch"></i>2.8s 0-60</span>
+              <span><i class="fas fa-road"></i>217 mph</span>
+            </div>
+            <div class="car-price">$1,150,000</div>
+          </div>
+        </article>
+
+        <article class="car-card" data-brand="bugatti">
+          <div class="car-image"><img src="images/chiron.jpg" alt="Bugatti Chiron"></div>
+          <div class="car-info">
+            <h3>Bugatti Chiron</h3>
+            <p class="car-desc">The Chiron is Bugatti's hyper sports car with an iconic design and unparalleled performance.</p>
+            <div class="car-specs">
+              <span><i class="fas fa-bolt"></i>1500 HP</span>
+              <span><i class="fas fa-stopwatch"></i>2.4s 0-60</span>
+              <span><i class="fas fa-road"></i>261 mph</span>
+            </div>
+            <div class="car-price">$3,000,000</div>
+          </div>
+        </article>
+
+        <article class="car-card" data-brand="aston">
+          <div class="car-image"><img src="images/aston.jpg" alt="Aston Martin DBS Superleggera"></div>
+          <div class="car-info">
+            <h3>Aston Martin DBS</h3>
+            <p class="car-desc">The DBS Superleggera is Aston Martin's flagship grand tourer with a twin-turbo V12.</p>
+            <div class="car-specs">
+              <span><i class="fas fa-bolt"></i>715 HP</span>
+              <span><i class="fas fa-stopwatch"></i>3.4s 0-60</span>
+              <span><i class="fas fa-road"></i>211 mph</span>
+            </div>
+            <div class="car-price">$304,000</div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section-title reveal">About Luxury Car Gallery</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>Welcome to the ultimate destination for supercar enthusiasts. Our gallery showcases the world's most exclusive, high-performance vehicles from legendary manufacturers.</p>
+          <p>Each car in our collection represents the pinnacle of automotive engineering, combining breathtaking design with cutting-edge technology.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <div class="stat-number">50+</div>
+              <div class="stat-label">Supercars</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">15</div>
+              <div class="stat-label">Brands</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">1000+</div>
+              <div class="stat-label">HP Average</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-image reveal">
+          <img src="images/showroom.jpg" alt="Supercar in a showroom">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">FeedBack</h2>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <p>Egypt, Cairo</p>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <p>+20 101 901 8111</p>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <p>abdoalrahmanalhadad765@gmail.com</p>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" name="email" placeholder="Your Email" required>
+          </div>
+          <div class="form-group">
+            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send Message</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h2><span class="luxury">SUPERCARS</span> GALLERY</h2>
+          <p class="footer-tagline">The ultimate supercar experience</p>
+        </div>
+        <div class="socials">
+          <a href="#" class="social" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <p class="footer-bottom">&copy; 2025 SUPERCARS Gallery. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>
